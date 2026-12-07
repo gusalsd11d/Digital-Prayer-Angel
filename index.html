@@ -21,24 +21,6 @@
         -webkit-touch-callout: none;
         font-family: sans-serif;
       }
-      /* 왼쪽 메뉴 */
-      #menu {
-        position: fixed;
-        top: 0;
-        left: 0;
-        width: 100px;
-        height: 100%;
-        padding: 20px;
-        box-sizing: border-box;
-        background: #fff;
-      }
-      #menu a {
-        display: block;
-        margin-bottom: 10px;
-        cursor: pointer;
-        color: blue;
-      }
-      /* iframe 영역: 메뉴(100px)를 뺀 나머지 화면 전체 */
       #stage {
         position: fixed;
         top: 0;
@@ -56,20 +38,6 @@
     </style>
   </head>
   <body>
-    <div id="menu">
-      <a onclick="loadHomework('Homework1')">Homework1</a>
-      <a onclick="loadHomework('Homework2-1')">Homework2-1</a>
-      <a onclick="loadHomework('Homework2-2')">Homework2-2</a>
-      <a onclick="loadHomework('Homework2-3')">Homework2-3</a>
-      <a onclick="loadHomework('Homework3')">Homework3</a>
-      <a onclick="loadHomework('중간과제_connection & DESTRUCTION')"
-        >중간과제_connection & DESTRUCTION</a
-      >
-      <a onclick="loadHomework('기말과제_디지털 기도 천사')"
-        >기말과제_디지털 기도 천사</a
-      >
-    </div>
-
     <div id="stage">
       <!-- 처음 열었을 때 보여줄 과제 -->
       <iframe id="viewer" src="기말과제_디지털 기도 천사/index.html"></iframe>
